@@ -1,0 +1,12 @@
+*.o
+a.out
+render_explosion
+test_vdb
+test_exr
+*.exr
+*.mov
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+!Makefile
